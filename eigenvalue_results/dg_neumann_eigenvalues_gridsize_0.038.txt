@@ -1,0 +1,2 @@
+Eigenvalues of dt^2 M^(-1)A: 2.42122e-17 <= lambda <= 1.26011
+Eigenvalues of M^(-1)[dt^2 A - (1/12) dt^4 A_2]: 0 <= lambda <= 1.25766
