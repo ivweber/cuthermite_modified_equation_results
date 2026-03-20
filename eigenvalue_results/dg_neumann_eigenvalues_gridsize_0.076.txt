@@ -1,2 +1,5 @@
+Minimum volume ratio for intersected cells: 0.0153605
+Maximum volume ratio for intersected cells: 0.988134
+
 Eigenvalues of dt^2 M^(-1)A: 7.39805e-18 <= lambda <= 1.2588
 Eigenvalues of M^(-1)[dt^2 A - (1/12) dt^4 A_2]: 2.22045e-16 <= lambda <= 1.24966

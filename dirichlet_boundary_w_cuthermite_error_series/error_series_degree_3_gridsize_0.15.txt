@@ -1,3 +1,6 @@
+Minimum volume ratio for intersected cells: 0.0311498
+Maximum volume ratio for intersected cells: 0.988134
+
 0.00258628
 0.00904216
 0.0087036
